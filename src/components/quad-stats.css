@@ -1,0 +1,210 @@
+.quad-stats-quad-stats {
+  gap: 16px;
+  width: 488px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.quad-stats-data-statistic-block1 {
+  gap: 18px;
+  width: 233px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.quad-stats-text10 {
+  color: rgb(52, 64, 81);
+  height: auto;
+  font-size: 66px;
+  font-style: Light;
+  text-align: left;
+  font-family: "Red Hat Text";
+  font-weight: 300;
+  line-height: 66px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.quad-stats-line231 {
+  width: 100%;
+  height: 2px;
+  align-self: stretch;
+}
+ 
+.quad-stats-text11 {
+  color: rgba(52, 64, 81, 1);
+  height: auto;
+  font-size: 20px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Red Hat Text;
+  font-weight: 400;
+  line-height: 150%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.quad-stats-data-statistic-block2 {
+  gap: 18px;
+  width: 233px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.quad-stats-text12 {
+  color: rgb(52, 64, 81);
+  height: auto;
+  font-size: 66px;
+  font-style: Light;
+  text-align: left;
+  font-family: "Red Hat Text";
+  font-weight: 300;
+  line-height: 66px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.quad-stats-line232 {
+  width: 100%;
+  height: 2px;
+  align-self: stretch;
+}
+ 
+.quad-stats-text13 {
+  color: rgba(52, 64, 81, 1);
+  height: auto;
+  font-size: 20px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Red Hat Text;
+  font-weight: 400;
+  line-height: 150%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.quad-stats-data-statistic-block3 {
+  gap: 18px;
+  width: 233px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.quad-stats-text14 {
+  color: rgb(52, 64, 81);
+  height: auto;
+  font-size: 66px;
+  font-style: Light;
+  text-align: left;
+  font-family: "Red Hat Text";
+  font-weight: 300;
+  line-height: 66px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.quad-stats-line233 {
+  width: 100%;
+  height: 2px;
+  align-self: stretch;
+}
+ 
+.quad-stats-text15 {
+  color: rgba(52, 64, 81, 1);
+  height: auto;
+  font-size: 20px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Red Hat Text;
+  font-weight: 400;
+  line-height: 150%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.quad-stats-data-statistic-block4 {
+  gap: 18px;
+  width: 233px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.quad-stats-text16 {
+  color: rgb(52, 64, 81);
+  height: auto;
+  font-size: 66px;
+  font-style: Light;
+  text-align: left;
+  font-family: "Red Hat Text";
+  font-weight: 300;
+  line-height: 66px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.quad-stats-line234 {
+  width: 100%;
+  height: 2px;
+  align-self: stretch;
+}
+ 
+.quad-stats-text17 {
+  color: rgba(52, 64, 81, 1);
+  height: auto;
+  font-size: 20px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Red Hat Text;
+  font-weight: 400;
+  line-height: 150%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.quad-stats-text18 {
+  display: inline-block;
+}
+ 
+.quad-stats-text19 {
+  display: inline-block;
+}
+ 
+.quad-stats-text20 {
+  display: inline-block;
+}
+ 
+.quad-stats-text21 {
+  display: inline-block;
+}
+ 
+.quad-stats-text22 {
+  display: inline-block;
+}
+ 
+.quad-stats-text23 {
+  display: inline-block;
+}
+ 
+.quad-stats-text24 {
+  display: inline-block;
+}
+ 
+.quad-stats-text25 {
+  display: inline-block;
+}

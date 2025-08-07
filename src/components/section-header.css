@@ -1,0 +1,108 @@
+.section-header-section-header {
+  gap: 8px;
+  width: 100%;
+  height: auto;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-self: center;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(226, 232, 240, 1);
+  border-style: solid;
+  border-width: 1px 0 0;
+  flex-direction: column;
+  background-color: rgba(255, 255, 255, 1);
+  border-top-width: 1px;
+  border-left-width: 0px;
+  border-right-width: 0px;
+  border-bottom-width: 0px;
+}
+ 
+.section-header-classcontainergreylight1 {
+  width: 1280px;
+  display: flex;
+  overflow: hidden;
+  flex-grow: 1;
+  align-self: center;
+  align-items: flex-start;
+  border-color: rgba(226, 232, 240, 1);
+  border-style: solid;
+  border-width: 1px 1px 0;
+  justify-content: flex-end;
+  border-top-width: 0px;
+  border-left-width: 1px;
+  border-right-width: 1px;
+  border-bottom-width: 0px;
+}
+ 
+.section-header-classcontainergreylight2 {
+  flex: 1;
+  display: flex;
+  padding: 8px;
+  overflow: hidden;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  border-color: rgba(226, 232, 240, 1);
+  border-style: solid;
+  border-width: 1px 1px 0;
+  flex-direction: column;
+  justify-content: center;
+  border-top-width: 0px;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-bottom-width: 0px;
+}
+ 
+.section-header-eyebrow {
+  color: rgba(51, 65, 85, 1);
+  height: auto;
+  font-size: 12px;
+  font-style: Semibold;
+  text-align: left;
+  font-family: Proxima Nova;
+  font-weight: 600;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.section-header-text1 {
+  color: rgba(51, 65, 85, 1);
+  height: auto;
+  font-size: 36px;
+  font-style: Semibold;
+  text-align: left;
+  font-family: Proxima Nova;
+  font-weight: 600;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.section-header-classcontainergreylight3 {
+  gap: 8px;
+  flex: 1;
+  display: flex;
+  padding: 8px;
+  overflow: hidden;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  border-color: rgba(226, 232, 240, 1);
+  border-style: solid;
+  border-width: 1px 1px 0 0;
+  border-top-width: 0px;
+  border-left-width: 0px;
+  border-right-width: 0px;
+  border-bottom-width: 0px;
+}
+ 
+.section-header-text2 {
+  display: inline-block;
+}
+ 
+.section-header-text3 {
+  display: inline-block;
+}

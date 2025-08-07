@@ -1,0 +1,230 @@
+.section-tldr-section-tldr {
+  gap: 8px;
+  width: 100%;
+  height: auto;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(226, 232, 240, 1);
+  border-style: solid;
+  border-width: 1px 0 0;
+  flex-direction: column;
+  background-color: rgba(255, 255, 255, 1);
+  border-top-width: 1px;
+  border-left-width: 0px;
+  border-right-width: 0px;
+  border-bottom-width: 0px;
+}
+ 
+.section-tldr-classcontainergreylight1 {
+  display: flex;
+  overflow: hidden;
+  min-width: 1280px;
+  align-self: center;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(226, 232, 240, 1);
+  border-style: solid;
+  border-width: 1px 1px 0;
+  justify-content: center;
+}
+ 
+.section-tldr-classcontainergreylight2 {
+  gap: 8px;
+  display: flex;
+  padding: 20px 24px;
+  overflow: hidden;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  border-color: rgba(226, 232, 240, 1);
+  border-style: solid;
+  border-width: 1px 1px 0;
+  border-top-width: 0px;
+  border-left-width: 0px;
+  border-right-width: 0px;
+  border-bottom-width: 0px;
+}
+ 
+.section-tldr-frame107 {
+  gap: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+ 
+.section-tldr-text10 {
+  color: rgb(71, 85, 105);
+  width: 328px;
+  height: auto;
+  font-size: 20px;
+  font-style: Extrabold;
+  text-align: left;
+  font-family: Proxima Nova;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.section-tldr-classcontainergreylight3 {
+  gap: 8px;
+  display: flex;
+  padding: 20px 24px;
+  overflow: hidden;
+  flex-grow: 1;
+  align-items: flex-start;
+}
+ 
+.section-tldr-frame108 {
+  gap: 8px;
+  width: 328px;
+  display: flex;
+  padding: 16px 0;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(51, 65, 85, 1);
+  border-style: solid;
+  border-width: 4px 0 0;
+}
+ 
+.section-tldr-text11 {
+  color: rgb(71, 85, 105);
+  height: auto;
+  font-size: 14px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Proxima Nova;
+  font-weight: 700;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.section-tldr-tablericonarrowupright1 {
+  width: 48px;
+  height: 48px;
+}
+ 
+.section-tldr-classcontainergreylight4 {
+  gap: 8px;
+  display: flex;
+  padding: 20px 24px;
+  overflow: hidden;
+  flex-grow: 1;
+  align-items: flex-start;
+}
+ 
+.section-tldr-frame109 {
+  gap: 8px;
+  display: flex;
+  padding: 16px 0;
+  align-items: center;
+  border-color: rgba(51, 65, 85, 1);
+  border-style: solid;
+  border-width: 4px 0 0;
+  justify-content: center;
+}
+ 
+.section-tldr-text12 {
+  color: rgb(71, 85, 105);
+  width: 328px;
+  height: auto;
+  font-size: 14px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Proxima Nova;
+  font-weight: 700;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.section-tldr-tablericonarrowupright2 {
+  width: 48px;
+  height: 48px;
+}
+ 
+.section-tldr-text13 {
+  color: rgb(71, 85, 105);
+  height: auto;
+  display: inline-block;
+  font-size: 14px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Proxima Nova;
+  font-weight: 700;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.section-tldr-text14 {
+  font-weight: 700;
+}
+ 
+.section-tldr-text16 {
+  font-style: normal;
+  font-weight: 400;
+}
+ 
+.section-tldr-text18 {
+  color: rgb(71, 85, 105);
+  width: 328px;
+  height: auto;
+  display: inline-block;
+  font-size: 20px;
+  font-style: Extrabold;
+  text-align: left;
+  font-family: Proxima Nova;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.section-tldr-text19 {
+  font-style: normal;
+  font-weight: 700;
+}
+ 
+.section-tldr-text22 {
+  font-size: 14px;
+}
+ 
+.section-tldr-text24 {
+  color: rgb(71, 85, 105);
+  width: 328px;
+  height: auto;
+  display: inline-block;
+  font-size: 14px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Proxima Nova;
+  font-weight: 700;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.section-tldr-text25 {
+  font-weight: 700;
+}
+ 
+.section-tldr-text27 {
+  font-style: normal;
+  font-weight: 400;
+}
+ 
+.section-tldr-text28 {
+  font-style: normal;
+  font-weight: 400;
+}
+ 
+.section-tldr-text29 {
+  font-style: normal;
+  font-weight: 400;
+}

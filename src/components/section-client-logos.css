@@ -1,0 +1,87 @@
+.section-client-logos-section-client-logos {
+  gap: 8px;
+  width: 100%;
+  height: auto;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(226, 232, 240, 1);
+  border-style: solid;
+  border-width: 1px 0 0;
+  flex-direction: row;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.section-client-logos-classcontainergreylight1 {
+  flex: 1;
+  width: 1280px;
+  display: flex;
+  overflow: hidden;
+  flex-grow: 1;
+  max-width: 1280px;
+  align-self: stretch;
+  align-items: flex-start;
+  border-color: rgba(226, 232, 240, 1);
+  border-style: solid;
+  border-width: 1px 1px 0;
+  justify-content: center;
+  border-top-width: 0px;
+  border-left-width: 0px;
+  border-right-width: 0px;
+  border-bottom-width: 0px;
+}
+ 
+.section-client-logos-classcontainergreylight2 {
+  gap: 8px;
+  width: 1280px;
+  display: flex;
+  padding: 20px 24px;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  border-color: var(--dl-color-wfk-basedsl-border-slate200);
+  border-width: 1px;
+  justify-content: center;
+  border-top-width: 0px;
+  border-left-width: 1px;
+  border-right-width: 1px;
+  border-bottom-width: 0px;
+}
+ 
+.section-client-logos-frame3466085 {
+  gap: 74px;
+  width: 100%;
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  justify-content: center;
+}
+ 
+.section-client-logos-logocoupa {
+  width: 92px;
+  height: 25px;
+}
+ 
+.section-client-logos-logollamasoft {
+  width: 105px;
+  height: 16px;
+}
+ 
+.section-client-logos-logo1insurer {
+  width: 87px;
+  height: 26px;
+}
+ 
+.section-client-logos-logoastonmartin {
+  width: 78px;
+  height: 30px;
+}
+ 
+.section-client-logos-logovalpak {
+  width: 75px;
+  height: 34px;
+}
